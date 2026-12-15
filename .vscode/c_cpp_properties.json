@@ -1,0 +1,96 @@
+//
+// !!! WARNING !!! AUTO-GENERATED FILE!
+// PLEASE DO NOT MODIFY IT AND USE "platformio.ini":
+// https://docs.platformio.org/page/projectconf/section_env_build.html#build-flags
+//
+{
+    "configurations": [
+        {
+            "name": "PlatformIO",
+            "includePath": [
+                "/home/eoin/Documents/PlatformIO/Projects/TemperatureSensorTest/include",
+                "/home/eoin/Documents/PlatformIO/Projects/TemperatureSensorTest/src",
+                "/home/eoin/Documents/PlatformIO/Projects/TemperatureSensorTest/lib/SparkFun_TMP117_Arduino_Library-master/src",
+                "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/Wire",
+                "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/Wire/utility",
+                "/home/eoin/.platformio/packages/framework-energiamsp430/cores/msp430",
+                "/home/eoin/.platformio/packages/framework-energiamsp430/variants/MSP-EXP430FR5994LP",
+                "/home/eoin/.platformio/packages/toolchain-timsp430/msp430/include",
+                "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/AIR430BoostEuropeETSI",
+                "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/AIR430BoostEuropeETSI/utility",
+                "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/AIR430BoostUSAFCC",
+                "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/AIR430BoostUSAFCC/utility",
+                "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/DriverLib",
+                "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/DriverLib/utility",
+                "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/EduBPMKII_Screen",
+                "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/IRremote",
+                "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/Kentec_35_SPI",
+                "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/LCD_Launchpad",
+                "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/LiquidCrystal",
+                "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/MspFlash",
+                "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/PubNub",
+                "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/SPI",
+                "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/SPI/utility",
+                "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/Servo",
+                "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/SoftwareSerial",
+                "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/Stepper",
+                "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/USBSerial",
+                "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/WiFi",
+                "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/WiFi/utility",
+                "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/aJson",
+                ""
+            ],
+            "browse": {
+                "limitSymbolsToIncludedHeaders": true,
+                "path": [
+                    "/home/eoin/Documents/PlatformIO/Projects/TemperatureSensorTest/include",
+                    "/home/eoin/Documents/PlatformIO/Projects/TemperatureSensorTest/src",
+                    "/home/eoin/Documents/PlatformIO/Projects/TemperatureSensorTest/lib/SparkFun_TMP117_Arduino_Library-master/src",
+                    "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/Wire",
+                    "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/Wire/utility",
+                    "/home/eoin/.platformio/packages/framework-energiamsp430/cores/msp430",
+                    "/home/eoin/.platformio/packages/framework-energiamsp430/variants/MSP-EXP430FR5994LP",
+                    "/home/eoin/.platformio/packages/toolchain-timsp430/msp430/include",
+                    "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/AIR430BoostEuropeETSI",
+                    "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/AIR430BoostEuropeETSI/utility",
+                    "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/AIR430BoostUSAFCC",
+                    "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/AIR430BoostUSAFCC/utility",
+                    "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/DriverLib",
+                    "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/DriverLib/utility",
+                    "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/EduBPMKII_Screen",
+                    "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/IRremote",
+                    "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/Kentec_35_SPI",
+                    "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/LCD_Launchpad",
+                    "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/LiquidCrystal",
+                    "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/MspFlash",
+                    "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/PubNub",
+                    "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/SPI",
+                    "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/SPI/utility",
+                    "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/Servo",
+                    "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/SoftwareSerial",
+                    "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/Stepper",
+                    "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/USBSerial",
+                    "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/WiFi",
+                    "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/WiFi/utility",
+                    "/home/eoin/.platformio/packages/framework-energiamsp430/libraries/aJson",
+                    ""
+                ]
+            },
+            "defines": [
+                "F_CPU=16000000L",
+                "PLATFORMIO=60200",
+                "ENERGIA_ARCH_MSP430",
+                "ENERGIA_MSP_EXP430FR5994LP",
+                "ARDUINO=10807",
+                "ENERGIA=10810",
+                ""
+            ],
+            "compilerPath": "/home/eoin/.platformio/packages/toolchain-timsp430/bin/msp430-gcc",
+            "compilerArgs": [
+                "-mmcu=msp430fr5994",
+                ""
+            ]
+        }
+    ],
+    "version": 4
+}
